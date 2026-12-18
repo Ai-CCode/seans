@@ -1,0 +1,9 @@
+# Аккаунты и секреты (пароли/сессии) — не публиковать
+accounts/
+*.log
+
+# Локальное
+.env
+.DS_Store
+Thumbs.db
+node_modules/

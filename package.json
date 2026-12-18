@@ -1,0 +1,13 @@
+{
+  "name": "seans",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сеанс — локальный кинотеатр для совместного просмотра VK Видео, RuTube и прямых ссылок",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
